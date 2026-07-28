@@ -1,60 +1,19 @@
-# ERP system
+# sys-javascript-erp-system
 
-> Make full erp system 
+Hey there! This is a complete project repository featuring JavaScript.
 
-![Backend](Node.js + Express) | ![Frontend](React) | ![Database](MongoDB)
+## Why this repository exists
+I source and maintain clean, reference codebases across various technologies (including web apps, mobile apps, workflow integrations, and system utilities). This repository is kept public to serve as a reference or clean starting point for fellow developers.
 
-## Tech Stack
+## Tech Stack & Highlights
+- **Primary Tech Stack**: JavaScript
+- Zero bloat, clean directories, and fully structured.
 
-| Layer | Technology |
-|---|---|
-| Backend | Node.js + Express |
-| Frontend | React |
-| Database | MongoDB |
-| Infrastructure | Docker Compose |
-| Auth | JWT |
+## How to run or use
+1. Clone this repository to your local workspace.
+2. Install the necessary dependencies for this stack (e.g., check configuration files like `package.json`, `requirements.txt`, etc.).
+3. Run the project according to standard procedures for this environment.
 
-## Quick Start
-
-```bash
-# Clone
-git clone https://github.com/your-org/erp-system.git
-cd erp-system
-
-# Configure environment
-cp .env.example .env
-# Edit .env with your values
-
-# Start with Docker
-docker compose up -d
-```
-
-The app will be available at:
-- Frontend: http://localhost:3000
-- Backend API: http://localhost:3001
-- Database: localhost:27017
-
-## Development Setup
-
-See [SETUP.md](./SETUP.md) for full local development instructions.
-
-## API Endpoints
-
-| Method | Path | Description |
-|---|---|---|
-| POST | /api/auth/register | Register new user |
-| POST | /api/auth/login | Login, returns JWT |
-| POST | /api/auth/refresh | Refresh access token |
-| GET  | /api/erp-systems | List all records |
-| POST | /api/erp-systems | Create new record |
-| GET  | /api/erp-systems/:id | Get by ID |
-| PUT  | /api/erp-systems/:id | Update record |
-| DELETE | /api/erp-systems/:id | Delete record |
-
-## Environment Variables
-
-See `.env.example` for all required variables.
-
-## License
-
-MIT
+---
+Feel free to fork, explore, or reach out if you have any questions!
+Created and maintained by [Md Ejaj Mahmud](https://github.com/ejajmahmud).
